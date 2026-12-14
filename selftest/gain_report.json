@@ -419,7 +419,7 @@
   "cases": [
     {
       "baseline": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_01_normal\\baseline\\Figure1.tiff",
+        "artifact": "selftest/_tmp/baseline_work/case_01_normal/baseline/Figure1.tiff",
         "elapsed_sec": 0.13,
         "integrity": {
           "aspect_ratio": "fail",
@@ -521,7 +521,7 @@
         "expect_status": "pass",
         "note": "规格齐全、无冲突：几何、dpi、色彩、压缩、线宽、最小字号与渲染回归都应通过"
       },
-      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_01_normal\\figure.py",
+      "figure_script": "selftest/cases/case_01_normal/figure.py",
       "item_table": [
         {
           "baseline_measured": "TIFF",
@@ -785,9 +785,9 @@
           "wall_clock_sec": 0.84
         }
       },
-      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_01_normal\\requirements.json",
+      "requirements": "selftest/cases/case_01_normal/requirements.json",
       "skill": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_01_normal\\skill\\Figure1.tiff",
+        "artifact": "selftest/_tmp/baseline_work/case_01_normal/skill/Figure1.tiff",
         "elapsed_sec": 0.84,
         "exit_code": 0,
         "integrity": {
@@ -908,7 +908,7 @@
     },
     {
       "baseline": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_02_extreme\\baseline\\Figure2.tif",
+        "artifact": "selftest/_tmp/baseline_work/case_02_extreme/baseline/Figure2.tif",
         "elapsed_sec": 0.1,
         "integrity": {
           "aspect_ratio": "fail",
@@ -1022,7 +1022,7 @@
         "expect_status": "fail",
         "note": "35x25 mm 装三栏 + 7 pt 起排：降到 6 pt 下限后仍贴边，按地板拒绝继续缩字，报 fail 并说明无法在不违反最小字号的前提下容纳"
       },
-      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_02_extreme\\figure.py",
+      "figure_script": "selftest/cases/case_02_extreme/figure.py",
       "item_table": [
         {
           "baseline_measured": "TIFF",
@@ -1286,9 +1286,9 @@
           "wall_clock_sec": 2.23
         }
       },
-      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_02_extreme\\requirements.json",
+      "requirements": "selftest/cases/case_02_extreme/requirements.json",
       "skill": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_02_extreme\\skill\\Figure2.tif",
+        "artifact": "selftest/_tmp/baseline_work/case_02_extreme/skill/Figure2.tif",
         "elapsed_sec": 2.23,
         "exit_code": 0,
         "integrity": {
@@ -1409,7 +1409,7 @@
     },
     {
       "baseline": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_03_missing_font\\baseline\\Figure3.pdf",
+        "artifact": "selftest/_tmp/baseline_work/case_03_missing_font/baseline/Figure3.pdf",
         "elapsed_sec": 0.4,
         "integrity": {
           "aspect_ratio": "fail",
@@ -1531,7 +1531,7 @@
         "expect_status": "fail",
         "note": "要求的字体不存在且要求 CMYK PDF：色彩与字体均如实 fail，不做静默替换"
       },
-      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_03_missing_font\\figure.py",
+      "figure_script": "selftest/cases/case_03_missing_font/figure.py",
       "item_table": [
         {
           "baseline_measured": "PDF",
@@ -1842,9 +1842,9 @@
           "wall_clock_sec": 1.86
         }
       },
-      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_03_missing_font\\requirements.json",
+      "requirements": "selftest/cases/case_03_missing_font/requirements.json",
       "skill": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_03_missing_font\\skill\\Figure3.pdf",
+        "artifact": "selftest/_tmp/baseline_work/case_03_missing_font/skill/Figure3.pdf",
         "elapsed_sec": 1.86,
         "exit_code": 0,
         "integrity": {
@@ -1983,7 +1983,7 @@
     },
     {
       "baseline": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_04_eps\\baseline\\Figure4.eps",
+        "artifact": "selftest/_tmp/baseline_work/case_04_eps/baseline/Figure4.eps",
         "elapsed_sec": 0.57,
         "integrity": {
           "not_blank": "fail",
@@ -2091,7 +2091,7 @@
         "expect_status": "unknown",
         "note": "无 Ghostscript：openable 与 not_blank 走 EPS 文本结构（header/BoundingBox/%%EOF、绘制算子计数）可判，只有 render_match 需要光栅化，因此 3 项中 2 项实测、1 项 unknown，status=unknown 绝不上调为 pass"
       },
-      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_04_eps\\figure.py",
+      "figure_script": "selftest/cases/case_04_eps/figure.py",
       "item_table": [
         {
           "baseline_measured": "EPS",
@@ -2312,9 +2312,9 @@
           "wall_clock_sec": 0.88
         }
       },
-      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_04_eps\\requirements.json",
+      "requirements": "selftest/cases/case_04_eps/requirements.json",
       "skill": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_04_eps\\skill\\Figure4.eps",
+        "artifact": "selftest/_tmp/baseline_work/case_04_eps/skill/Figure4.eps",
         "elapsed_sec": 0.88,
         "exit_code": 0,
         "integrity": {
@@ -2440,7 +2440,7 @@
     {
       "baseline": {
         "error": "upstream figure script is broken on purpose (selftest case_05)",
-        "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\baseline_compare.py\", line 174, in run_case\n    baseline_elapsed = naive_export(req, script_path, baseline_target)\n  File \"C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\baseline_compare.py\", line 52, in naive_export\n    figure = module.make_figure() if hasattr(module, \"make_figure\") else plt.gcf()\n             ~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_05_broken\\figure.py\", line 13, in make_figure\n    raise RuntimeError(\"upstream figure script is broken on purpose (selftest case_05)\")\nRuntimeError: upstream figure script is broken on purpose (selftest case_05)\n"
+        "traceback": "Traceback (most recent call last):\n  File \"baseline_compare.py\", line 174, in run_case\n    baseline_elapsed = naive_export(req, script_path, baseline_target)\n  File \"baseline_compare.py\", line 52, in naive_export\n    figure = module.make_figure() if hasattr(module, \"make_figure\") else plt.gcf()\n             ~~~~~~~~~~~~~~~~~~^^\n  File \"selftest/cases/case_05_broken/figure.py\", line 13, in make_figure\n    raise RuntimeError(\"upstream figure script is broken on purpose (selftest case_05)\")\nRuntimeError: upstream figure script is broken on purpose (selftest case_05)\n"
       },
       "case_id": "case_05_broken",
       "denominator": {
@@ -2453,7 +2453,7 @@
         "expect_status": "fail",
         "note": "上游脚本故意抛错：必须仍然写出 result.json，status=fail、带错误码与字段，traceback 只进 diagnostics"
       },
-      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_05_broken\\figure.py",
+      "figure_script": "selftest/cases/case_05_broken/figure.py",
       "item_table": [
         {
           "baseline_measured": null,
@@ -2504,9 +2504,9 @@
           "wall_clock_sec": 0.03
         }
       },
-      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_05_broken\\requirements.json",
+      "requirements": "selftest/cases/case_05_broken/requirements.json",
       "skill": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_05_broken\\skill\\Figure5.tiff",
+        "artifact": "selftest/_tmp/baseline_work/case_05_broken/skill/Figure5.tiff",
         "elapsed_sec": 0.03,
         "exit_code": 0,
         "integrity": {},
@@ -2517,7 +2517,7 @@
     },
     {
       "baseline": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_06_cmyk_tiff\\baseline\\Figure6.tif",
+        "artifact": "selftest/_tmp/baseline_work/case_06_cmyk_tiff/baseline/Figure6.tif",
         "elapsed_sec": 0.06,
         "integrity": {
           "aspect_ratio": "fail",
@@ -2619,7 +2619,7 @@
         "expect_status": "pass",
         "note": "印刷 TIFF：600 dpi、85x60 mm、CMYK 由 Pillow 写入、LZW、无透明、Arial 经 metric-compatible 替换为 Liberation Sans、线宽 0.75 对 0.72 在 0.06 pt 半像素容差内；全部约束都应在纯 Python 栈内通过，不依赖 Ghostscript"
       },
-      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_06_cmyk_tiff\\figure.py",
+      "figure_script": "selftest/cases/case_06_cmyk_tiff/figure.py",
       "item_table": [
         {
           "baseline_measured": "TIFF",
@@ -2883,9 +2883,9 @@
           "wall_clock_sec": 0.62
         }
       },
-      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_06_cmyk_tiff\\requirements.json",
+      "requirements": "selftest/cases/case_06_cmyk_tiff/requirements.json",
       "skill": {
-        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_06_cmyk_tiff\\skill\\Figure6.tif",
+        "artifact": "selftest/_tmp/baseline_work/case_06_cmyk_tiff/skill/Figure6.tif",
         "elapsed_sec": 0.62,
         "exit_code": 0,
         "integrity": {
@@ -3007,5 +3007,5 @@
   ],
   "generated_at": "2026-12-14T22:45:24",
   "method": "baseline = default savefig without dpi/size/font/colour control; skill = export_artwork.py; both measured by measure_props.py + check_integrity.py",
-  "workdir": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work"
+  "workdir": "selftest/_tmp/baseline_work"
 }
