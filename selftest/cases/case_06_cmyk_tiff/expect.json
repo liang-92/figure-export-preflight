@@ -1,0 +1,5 @@
+{
+  "expect_status": "pass",
+  "expect_error_code": null,
+  "note": "印刷 TIFF：600 dpi、85x60 mm、CMYK 由 Pillow 写入、LZW、无透明、Arial 经 metric-compatible 替换为 Liberation Sans、线宽 0.75 对 0.72 在 0.06 pt 半像素容差内；全部约束都应在纯 Python 栈内通过，不依赖 Ghostscript"
+}

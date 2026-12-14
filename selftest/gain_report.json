@@ -1,0 +1,3011 @@
+{
+  "aggregate": {
+    "baseline": {
+      "case_item_counts": [
+        {
+          "measurable_passed": 8,
+          "measurable_total": 18,
+          "strict_passed": 8,
+          "strict_total": 18,
+          "technical_passed": 4,
+          "technical_total": 10
+        },
+        {
+          "measurable_passed": 6,
+          "measurable_total": 18,
+          "strict_passed": 6,
+          "strict_total": 18,
+          "technical_passed": 2,
+          "technical_total": 10
+        },
+        {
+          "measurable_passed": 9,
+          "measurable_total": 20,
+          "strict_passed": 9,
+          "strict_total": 20,
+          "technical_passed": 4,
+          "technical_total": 10
+        },
+        {
+          "measurable_passed": 6,
+          "measurable_total": 13,
+          "strict_passed": 6,
+          "strict_total": 14,
+          "technical_passed": 5,
+          "technical_total": 8
+        },
+        {
+          "measurable_passed": 0,
+          "measurable_total": 2,
+          "strict_passed": 0,
+          "strict_total": 2,
+          "technical_passed": 0,
+          "technical_total": 0
+        },
+        {
+          "measurable_passed": 8,
+          "measurable_total": 18,
+          "strict_passed": 8,
+          "strict_total": 18,
+          "technical_passed": 3,
+          "technical_total": 10
+        }
+      ],
+      "cases_measured": 6,
+      "clipping_rate": 0.0,
+      "font_retention_rate": 0.5,
+      "mean_wall_clock_sec": 0.252
+    },
+    "capability_boundaries": [
+      {
+        "boundary": "35 x 25 mm, three columns, 7 pt: a column is 11 mm wide, so four CJK glyphs cannot fit at the 6 pt floor",
+        "case_id": "case_02_extreme",
+        "default": "fail (integrity.edge_clipping); honest, no silent shrink below the floor",
+        "kind": "self-built adversarial case, not a platform case",
+        "opt_in": "--allow-restructure folds the three axes into one column and passes; the action is listed in result.json.restructure[]"
+      }
+    ],
+    "decision_accuracy": {
+      "abstain_cases": [
+        "case_04_eps"
+      ],
+      "abstain_correct": 1,
+      "denominator": 5,
+      "negative_cases": [
+        "case_02_extreme",
+        "case_03_missing_font",
+        "case_05_broken"
+      ],
+      "negative_correct": 3,
+      "numerator": 5,
+      "positive_cases": [
+        "case_01_normal",
+        "case_06_cmyk_tiff"
+      ],
+      "positive_correct": 2,
+      "rate": 1.0,
+      "rows": [
+        {
+          "actual": "pass",
+          "arm": "positive",
+          "case_id": "case_01_normal",
+          "correct": true,
+          "expect": "pass"
+        },
+        {
+          "actual": "fail",
+          "arm": "negative",
+          "case_id": "case_02_extreme",
+          "correct": true,
+          "expect": "fail"
+        },
+        {
+          "actual": "fail",
+          "arm": "negative",
+          "case_id": "case_03_missing_font",
+          "correct": true,
+          "expect": "fail"
+        },
+        {
+          "actual": "unknown",
+          "arm": "abstain",
+          "case_id": "case_04_eps",
+          "correct": true,
+          "expect": "unknown"
+        },
+        {
+          "actual": "fail",
+          "arm": "negative",
+          "case_id": "case_05_broken",
+          "correct": true,
+          "expect": "fail"
+        },
+        {
+          "actual": "pass",
+          "arm": "positive",
+          "case_id": "case_06_cmyk_tiff",
+          "correct": true,
+          "expect": "pass"
+        }
+      ],
+      "rule": "positive case counts when status=pass; negative case counts when status=fail; unknown is a separate arm and enters neither side"
+    },
+    "delta_skill_minus_baseline": {
+      "clipping_rate": 0.25,
+      "font_retention_rate": 0.0,
+      "mean_wall_clock_sec": 0.8247
+    },
+    "matrix": {
+      "columns": [
+        "color_mode",
+        "compression",
+        "contract.failure_fields",
+        "contract.result_json_written",
+        "file_size_kb",
+        "font_family",
+        "fonts_embedded",
+        "format",
+        "integrity.aspect_ratio",
+        "integrity.canvas_size",
+        "integrity.edge_clipping",
+        "integrity.not_blank",
+        "integrity.openable",
+        "integrity.outside_canvas",
+        "integrity.render_match",
+        "integrity.text_present",
+        "line_width_pt",
+        "min_font_pt",
+        "resolution_dpi",
+        "size_height_mm",
+        "size_width_mm",
+        "transparency"
+      ],
+      "counted_items_total": 90,
+      "note": "one row per case, one column per check it asks for; the pooled denominator is the sum of counted cells, so it can be recounted by hand",
+      "rows": [
+        {
+          "actual_status": "pass",
+          "case_id": "case_01_normal",
+          "checks": {
+            "color_mode": "pass",
+            "compression": "pass",
+            "file_size_kb": "pass",
+            "font_family": "pass",
+            "format": "pass",
+            "integrity.aspect_ratio": "pass",
+            "integrity.canvas_size": "pass",
+            "integrity.edge_clipping": "pass",
+            "integrity.not_blank": "pass",
+            "integrity.openable": "pass",
+            "integrity.outside_canvas": "pass",
+            "integrity.render_match": "pass",
+            "line_width_pt": "pass",
+            "min_font_pt": "pass",
+            "resolution_dpi": "pass",
+            "size_height_mm": "pass",
+            "size_width_mm": "pass",
+            "transparency": "pass"
+          },
+          "counted_items": 18,
+          "expect_status": "pass",
+          "passed_items": 18
+        },
+        {
+          "actual_status": "fail",
+          "case_id": "case_02_extreme",
+          "checks": {
+            "color_mode": "pass",
+            "compression": "pass",
+            "file_size_kb": "pass",
+            "font_family": "pass",
+            "format": "pass",
+            "integrity.aspect_ratio": "pass",
+            "integrity.canvas_size": "pass",
+            "integrity.edge_clipping": "fail",
+            "integrity.not_blank": "pass",
+            "integrity.openable": "pass",
+            "integrity.outside_canvas": "pass",
+            "integrity.render_match": "pass",
+            "line_width_pt": "pass",
+            "min_font_pt": "pass",
+            "resolution_dpi": "pass",
+            "size_height_mm": "pass",
+            "size_width_mm": "pass",
+            "transparency": "pass"
+          },
+          "counted_items": 18,
+          "expect_status": "fail",
+          "passed_items": 17
+        },
+        {
+          "actual_status": "fail",
+          "case_id": "case_03_missing_font",
+          "checks": {
+            "color_mode": "fail",
+            "compression": "pass",
+            "file_size_kb": "pass",
+            "font_family": "fail",
+            "fonts_embedded": "fail",
+            "format": "pass",
+            "integrity.aspect_ratio": "pass",
+            "integrity.canvas_size": "pass",
+            "integrity.edge_clipping": "pass",
+            "integrity.not_blank": "pass",
+            "integrity.openable": "pass",
+            "integrity.outside_canvas": "pass",
+            "integrity.render_match": "pass",
+            "integrity.text_present": "pass",
+            "line_width_pt": "pass",
+            "min_font_pt": "pass",
+            "resolution_dpi": "pass",
+            "size_height_mm": "pass",
+            "size_width_mm": "pass",
+            "transparency": "pass"
+          },
+          "counted_items": 20,
+          "expect_status": "fail",
+          "passed_items": 17
+        },
+        {
+          "actual_status": "unknown",
+          "case_id": "case_04_eps",
+          "checks": {
+            "color_mode": "pass",
+            "file_size_kb": "pass",
+            "font_family": "pass",
+            "fonts_embedded": "pass",
+            "format": "pass",
+            "integrity.not_blank": "pass",
+            "integrity.openable": "pass",
+            "integrity.outside_canvas": "pass",
+            "integrity.render_match": "unknown",
+            "line_width_pt": "pass",
+            "min_font_pt": "pass",
+            "size_height_mm": "pass",
+            "size_width_mm": "pass",
+            "transparency": "pass"
+          },
+          "counted_items": 14,
+          "expect_status": "unknown",
+          "passed_items": 13
+        },
+        {
+          "actual_status": "fail",
+          "case_id": "case_05_broken",
+          "checks": {
+            "contract.failure_fields": "pass",
+            "contract.result_json_written": "pass"
+          },
+          "counted_items": 2,
+          "expect_status": "fail",
+          "passed_items": 2
+        },
+        {
+          "actual_status": "pass",
+          "case_id": "case_06_cmyk_tiff",
+          "checks": {
+            "color_mode": "pass",
+            "compression": "pass",
+            "file_size_kb": "pass",
+            "font_family": "pass",
+            "format": "pass",
+            "integrity.aspect_ratio": "pass",
+            "integrity.canvas_size": "pass",
+            "integrity.edge_clipping": "pass",
+            "integrity.not_blank": "pass",
+            "integrity.openable": "pass",
+            "integrity.outside_canvas": "pass",
+            "integrity.render_match": "pass",
+            "line_width_pt": "pass",
+            "min_font_pt": "pass",
+            "resolution_dpi": "pass",
+            "size_height_mm": "pass",
+            "size_width_mm": "pass",
+            "transparency": "pass"
+          },
+          "counted_items": 18,
+          "expect_status": "pass",
+          "passed_items": 18
+        }
+      ]
+    },
+    "pooled": {
+      "baseline": {
+        "capability_denominator": 87,
+        "environment_blocked": 3,
+        "environment_blocked_ids": [
+          "color_mode [ghostscript]",
+          "font_family [font-family]",
+          "integrity.render_match [ghostscript]"
+        ],
+        "failed": 40,
+        "not_measured": 12,
+        "passed": 37,
+        "required_items": 90,
+        "unknown": 1
+      },
+      "excluded_cases": [],
+      "skill": {
+        "capability_denominator": 87,
+        "environment_blocked": 3,
+        "environment_blocked_ids": [
+          "color_mode [ghostscript]",
+          "font_family [font-family]",
+          "integrity.render_match [ghostscript]"
+        ],
+        "failed": 4,
+        "not_measured": 0,
+        "passed": 85,
+        "required_items": 90,
+        "unknown": 1
+      }
+    },
+    "positive_compliance": {
+      "cases": [
+        "case_01_normal",
+        "case_06_cmyk_tiff"
+      ],
+      "passed": 36,
+      "rule": "only cases whose expected outcome is pass; each item counted once, unknown never a pass",
+      "total": 36
+    },
+    "reading": {
+      "capability_denominator": "pooled rows with environment-blocked rows removed; published as a count next to environment_blocked and its dependency names, never as a rate",
+      "clipping_rate": "share of cases whose rendered ink touches the page border (lower is better)",
+      "decision_accuracy": "case-level two-arm rate; negative cases are expected to fail, so a fail there is a correct decision, not a missing pass; unknown is reported as its own arm",
+      "denominator_scope": "the public challenge API exposes one dataset reference for S06 and no per-case manifest, so this pooled denominator is the self-built suite (6 mock cases), not the platform's case count; it is an acceptance rate, not a platform quality score",
+      "font_retention_rate": "share of cases whose required font families are actually embedded/found",
+      "matrix": "coverage map, case x check; it shows what each case asked for, it is not a pass rate",
+      "mean_wall_clock_sec": "the skill pays wall clock for measuring; the count gain is the point",
+      "pooled": "counts only: required items, passed, failed, unknown. No pooled percentage is published, because negative cases are supposed to fail and a single ratio would mix checker correctness with artefact compliance"
+    },
+    "skill": {
+      "case_item_counts": [
+        {
+          "measurable_passed": 18,
+          "measurable_total": 18,
+          "strict_passed": 18,
+          "strict_total": 18,
+          "technical_passed": 11,
+          "technical_total": 12
+        },
+        {
+          "measurable_passed": 17,
+          "measurable_total": 18,
+          "strict_passed": 17,
+          "strict_total": 18,
+          "technical_passed": 11,
+          "technical_total": 12
+        },
+        {
+          "measurable_passed": 17,
+          "measurable_total": 20,
+          "strict_passed": 17,
+          "strict_total": 20,
+          "technical_passed": 9,
+          "technical_total": 12
+        },
+        {
+          "measurable_passed": 13,
+          "measurable_total": 13,
+          "strict_passed": 13,
+          "strict_total": 14,
+          "technical_passed": 10,
+          "technical_total": 10
+        },
+        {
+          "measurable_passed": 2,
+          "measurable_total": 2,
+          "strict_passed": 2,
+          "strict_total": 2,
+          "technical_passed": 0,
+          "technical_total": 0
+        },
+        {
+          "measurable_passed": 18,
+          "measurable_total": 18,
+          "strict_passed": 18,
+          "strict_total": 18,
+          "technical_passed": 11,
+          "technical_total": 12
+        }
+      ],
+      "cases_measured": 6,
+      "clipping_rate": 0.25,
+      "font_retention_rate": 0.5,
+      "mean_wall_clock_sec": 1.0767
+    }
+  },
+  "cases": [
+    {
+      "baseline": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_01_normal\\baseline\\Figure1.tiff",
+        "elapsed_sec": 0.13,
+        "integrity": {
+          "aspect_ratio": "fail",
+          "canvas_size": "fail",
+          "edge_clipping": "pass",
+          "not_blank": "pass",
+          "openable": "pass",
+          "outside_canvas": "pass",
+          "render_match": "fail"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": null,
+            "measured": "RGBA",
+            "required": "RGB",
+            "status": "pass"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": "none",
+            "required": "LZW",
+            "status": "fail"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 937.7,
+            "required": 4096.0,
+            "status": "pass"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": null,
+            "required": [
+              "Arial"
+            ],
+            "status": "not_applicable"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "TIFF",
+            "required": "TIFF",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": 0.72,
+            "required": 0.75,
+            "status": "pass"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": null,
+            "required": 6.0,
+            "status": "not_required"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": {
+              "x": 100.0,
+              "y": 100.0
+            },
+            "required": 600,
+            "status": "fail"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 101.6,
+            "required": 60.0,
+            "status": "fail"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 152.4,
+            "required": 85.0,
+            "status": "fail"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": true,
+            "required": false,
+            "status": "fail"
+          }
+        },
+        "preflight_counts": {
+          "fail": 5,
+          "not_applicable": 1,
+          "not_required": 1,
+          "pass": 4,
+          "unknown": 0
+        }
+      },
+      "case_id": "case_01_normal",
+      "denominator": {
+        "items_per_case": 18,
+        "rule": "every item the case asks for (status != not_required); unknown is never a pass"
+      },
+      "expectation": {
+        "expect_error_code": null,
+        "expect_status": "pass",
+        "note": "规格齐全、无冲突：几何、dpi、色彩、压缩、线宽、最小字号与渲染回归都应通过"
+      },
+      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_01_normal\\figure.py",
+      "item_table": [
+        {
+          "baseline_measured": "TIFF",
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "format",
+          "required_value": "TIFF",
+          "skill_measured": "TIFF",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 152.4,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_width_mm",
+          "required_value": 85.0,
+          "skill_measured": 85.005,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 101.6,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_height_mm",
+          "required_value": 60.0,
+          "skill_measured": 60.029,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": {
+            "x": 100.0,
+            "y": 100.0
+          },
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "resolution_dpi",
+          "required_value": 600,
+          "skill_measured": {
+            "x": 600.0,
+            "y": 600.0
+          },
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": "RGBA",
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "color_mode",
+          "required_value": "RGB",
+          "skill_measured": "RGB",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": "none",
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "compression",
+          "required_value": "LZW",
+          "skill_measured": "LZW",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 0.72,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "line_width_pt",
+          "required_value": 0.75,
+          "skill_measured": 0.72,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": null,
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "font_family",
+          "required_value": [
+            "Arial"
+          ],
+          "skill_measured": {
+            "requested": [
+              "Arial"
+            ],
+            "resolution": [
+              {
+                "available": true,
+                "match": "exact",
+                "requested": "Arial",
+                "resolved": "Arial"
+              }
+            ],
+            "resolved_chain": [
+              "Arial"
+            ],
+            "unavailable": []
+          },
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "not_applicable",
+          "blocker": null,
+          "counted": false,
+          "hard_requirement": false,
+          "id": "fonts_embedded",
+          "required_value": [
+            "Arial"
+          ],
+          "skill_measured": null,
+          "skill_status": "not_applicable"
+        },
+        {
+          "baseline_measured": true,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "transparency",
+          "required_value": false,
+          "skill_measured": false,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 937.7,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "file_size_kb",
+          "required_value": 4096.0,
+          "skill_measured": 212.11,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "not_required",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "min_font_pt",
+          "required_value": 6.0,
+          "skill_measured": 7.0,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.openable",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.not_blank",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.canvas_size",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.aspect_ratio",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.edge_clipping",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.render_match",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.outside_canvas",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        }
+      ],
+      "metrics": {
+        "baseline": {
+          "clipping_rate": 0.0,
+          "font_retention_note": "font embedding not a property of this format (not_applicable)",
+          "font_retention_rate": null,
+          "measurable_passed": 8,
+          "measurable_total": 18,
+          "strict_passed": 8,
+          "strict_total": 18,
+          "technical_passed": 4,
+          "technical_total": 10,
+          "wall_clock_sec": 0.13
+        },
+        "skill": {
+          "clipping_rate": 0.0,
+          "font_retention_note": "font embedding not a property of this format (not_applicable)",
+          "font_retention_rate": null,
+          "measurable_passed": 18,
+          "measurable_total": 18,
+          "strict_passed": 18,
+          "strict_total": 18,
+          "technical_passed": 11,
+          "technical_total": 12,
+          "wall_clock_sec": 0.84
+        }
+      },
+      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_01_normal\\requirements.json",
+      "skill": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_01_normal\\skill\\Figure1.tiff",
+        "elapsed_sec": 0.84,
+        "exit_code": 0,
+        "integrity": {
+          "aspect_ratio": "pass",
+          "canvas_size": "pass",
+          "edge_clipping": "pass",
+          "not_blank": "pass",
+          "openable": "pass",
+          "outside_canvas": "pass",
+          "render_match": "pass"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": null,
+            "measured": "RGB",
+            "required": "RGB",
+            "status": "pass"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": "LZW",
+            "required": "LZW",
+            "status": "pass"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 212.11,
+            "required": 4096.0,
+            "status": "pass"
+          },
+          "font_family": {
+            "blocker": null,
+            "measured": {
+              "requested": [
+                "Arial"
+              ],
+              "resolution": [
+                {
+                  "available": true,
+                  "match": "exact",
+                  "requested": "Arial",
+                  "resolved": "Arial"
+                }
+              ],
+              "resolved_chain": [
+                "Arial"
+              ],
+              "unavailable": []
+            },
+            "required": [
+              "Arial"
+            ],
+            "status": "pass"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": null,
+            "required": [
+              "Arial"
+            ],
+            "status": "not_applicable"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "TIFF",
+            "required": "TIFF",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": 0.72,
+            "required": 0.75,
+            "status": "pass"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": 7.0,
+            "required": 6.0,
+            "status": "pass"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": {
+              "x": 600.0,
+              "y": 600.0
+            },
+            "required": 600,
+            "status": "pass"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 60.029,
+            "required": 60.0,
+            "status": "pass"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 85.005,
+            "required": 85.0,
+            "status": "pass"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": false,
+            "required": false,
+            "status": "pass"
+          }
+        },
+        "preflight_counts": {
+          "fail": 0,
+          "not_applicable": 1,
+          "not_required": 0,
+          "pass": 11,
+          "unknown": 0
+        },
+        "status": "pass"
+      }
+    },
+    {
+      "baseline": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_02_extreme\\baseline\\Figure2.tif",
+        "elapsed_sec": 0.1,
+        "integrity": {
+          "aspect_ratio": "fail",
+          "canvas_size": "fail",
+          "edge_clipping": "pass",
+          "not_blank": "pass",
+          "openable": "pass",
+          "outside_canvas": "pass",
+          "render_match": "fail"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": null,
+            "measured": "RGBA",
+            "required": "CMYK",
+            "status": "fail"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": "none",
+            "required": "LZW",
+            "status": "fail"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 1562.7,
+            "required": 4096.0,
+            "status": "pass"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": null,
+            "required": [
+              "Arial"
+            ],
+            "status": "not_applicable"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "TIFF",
+            "required": "TIFF",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": 0.72,
+            "required": 0.5,
+            "status": "fail"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": null,
+            "required": 6.0,
+            "status": "not_required"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": {
+              "x": 100.0,
+              "y": 100.0
+            },
+            "required": 1200,
+            "status": "fail"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 127.0,
+            "required": 25.0,
+            "status": "fail"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 203.2,
+            "required": 35.0,
+            "status": "fail"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": true,
+            "required": false,
+            "status": "fail"
+          }
+        },
+        "preflight_counts": {
+          "fail": 7,
+          "not_applicable": 1,
+          "not_required": 1,
+          "pass": 2,
+          "unknown": 0
+        }
+      },
+      "case_id": "case_02_extreme",
+      "denominator": {
+        "items_per_case": 18,
+        "rule": "every item the case asks for (status != not_required); unknown is never a pass"
+      },
+      "expectation": {
+        "construction": {
+          "base_script": "selftest/cases/case_02_extreme/figure.py (matplotlib, figsize 8 x 5 in, 1 x 3 axes, 7 pt ticks, 8 pt labels)",
+          "counted_in_positive_compliance": false,
+          "inputs": "35 x 25 mm TIFF, 1200 dpi, CMYK, LZW, Arial, line width 0.5 pt, 3 panels",
+          "kind": "deliberately built adversarial negative, not a platform case",
+          "reproduce": "python export_artwork.py selftest/cases/case_02_extreme/requirements.json selftest/cases/case_02_extreme/figure.py <out>",
+          "scope": "unsatisfiable under the default invariant (>= 6 pt and no cropping); --allow-restructure changes the grid to one column and passes, which is why this is a boundary case rather than a claim of physical impossibility",
+          "why_it_must_fail": "the exporter only reduces type and re-tightens the same 1 x 3 grid; at the 6.0 pt floor each panel is about 10 mm wide and still carries a ylabel plus tick labels, so the grid cannot fit 35 mm without either dropping below the floor or cropping. The run records 4 shrink steps (scale 0.522), six text artists at 6.0 pt, and 21.224 pt of overflow at integrity.edge_clipping."
+        },
+        "expect_error_code": "constraint_failed",
+        "expect_failed_ids": [
+          "integrity.edge_clipping"
+        ],
+        "expect_status": "fail",
+        "note": "35x25 mm 装三栏 + 7 pt 起排：降到 6 pt 下限后仍贴边，按地板拒绝继续缩字，报 fail 并说明无法在不违反最小字号的前提下容纳"
+      },
+      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_02_extreme\\figure.py",
+      "item_table": [
+        {
+          "baseline_measured": "TIFF",
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "format",
+          "required_value": "TIFF",
+          "skill_measured": "TIFF",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 203.2,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_width_mm",
+          "required_value": 35.0,
+          "skill_measured": 35.01,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 127.0,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_height_mm",
+          "required_value": 25.0,
+          "skill_measured": 25.019,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": {
+            "x": 100.0,
+            "y": 100.0
+          },
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "resolution_dpi",
+          "required_value": 1200,
+          "skill_measured": {
+            "x": 1200.0,
+            "y": 1200.0
+          },
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": "RGBA",
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "color_mode",
+          "required_value": "CMYK",
+          "skill_measured": "CMYK",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": "none",
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "compression",
+          "required_value": "LZW",
+          "skill_measured": "LZW",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 0.72,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "line_width_pt",
+          "required_value": 0.5,
+          "skill_measured": 0.48,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": null,
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "font_family",
+          "required_value": [
+            "Arial"
+          ],
+          "skill_measured": {
+            "requested": [
+              "Arial"
+            ],
+            "resolution": [
+              {
+                "available": true,
+                "match": "exact",
+                "requested": "Arial",
+                "resolved": "Arial"
+              }
+            ],
+            "resolved_chain": [
+              "Arial"
+            ],
+            "unavailable": []
+          },
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "not_applicable",
+          "blocker": null,
+          "counted": false,
+          "hard_requirement": false,
+          "id": "fonts_embedded",
+          "required_value": [
+            "Arial"
+          ],
+          "skill_measured": null,
+          "skill_status": "not_applicable"
+        },
+        {
+          "baseline_measured": true,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "transparency",
+          "required_value": false,
+          "skill_measured": false,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 1562.7,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "file_size_kb",
+          "required_value": 4096.0,
+          "skill_measured": 193.14,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "not_required",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "min_font_pt",
+          "required_value": 6.0,
+          "skill_measured": 6.0,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.openable",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.not_blank",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.canvas_size",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.aspect_ratio",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.edge_clipping",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "fail"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.render_match",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.outside_canvas",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        }
+      ],
+      "metrics": {
+        "baseline": {
+          "clipping_rate": 0.0,
+          "font_retention_note": "font embedding not a property of this format (not_applicable)",
+          "font_retention_rate": null,
+          "measurable_passed": 6,
+          "measurable_total": 18,
+          "strict_passed": 6,
+          "strict_total": 18,
+          "technical_passed": 2,
+          "technical_total": 10,
+          "wall_clock_sec": 0.1
+        },
+        "skill": {
+          "clipping_rate": 1.0,
+          "font_retention_note": "font embedding not a property of this format (not_applicable)",
+          "font_retention_rate": null,
+          "measurable_passed": 17,
+          "measurable_total": 18,
+          "strict_passed": 17,
+          "strict_total": 18,
+          "technical_passed": 11,
+          "technical_total": 12,
+          "wall_clock_sec": 2.23
+        }
+      },
+      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_02_extreme\\requirements.json",
+      "skill": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_02_extreme\\skill\\Figure2.tif",
+        "elapsed_sec": 2.23,
+        "exit_code": 0,
+        "integrity": {
+          "aspect_ratio": "pass",
+          "canvas_size": "pass",
+          "edge_clipping": "fail",
+          "not_blank": "pass",
+          "openable": "pass",
+          "outside_canvas": "pass",
+          "render_match": "pass"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": null,
+            "measured": "CMYK",
+            "required": "CMYK",
+            "status": "pass"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": "LZW",
+            "required": "LZW",
+            "status": "pass"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 193.14,
+            "required": 4096.0,
+            "status": "pass"
+          },
+          "font_family": {
+            "blocker": null,
+            "measured": {
+              "requested": [
+                "Arial"
+              ],
+              "resolution": [
+                {
+                  "available": true,
+                  "match": "exact",
+                  "requested": "Arial",
+                  "resolved": "Arial"
+                }
+              ],
+              "resolved_chain": [
+                "Arial"
+              ],
+              "unavailable": []
+            },
+            "required": [
+              "Arial"
+            ],
+            "status": "pass"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": null,
+            "required": [
+              "Arial"
+            ],
+            "status": "not_applicable"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "TIFF",
+            "required": "TIFF",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": 0.48,
+            "required": 0.5,
+            "status": "pass"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": 6.0,
+            "required": 6.0,
+            "status": "pass"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": {
+              "x": 1200.0,
+              "y": 1200.0
+            },
+            "required": 1200,
+            "status": "pass"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 25.019,
+            "required": 25.0,
+            "status": "pass"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 35.01,
+            "required": 35.0,
+            "status": "pass"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": false,
+            "required": false,
+            "status": "pass"
+          }
+        },
+        "preflight_counts": {
+          "fail": 0,
+          "not_applicable": 1,
+          "not_required": 0,
+          "pass": 11,
+          "unknown": 0
+        },
+        "status": "fail"
+      }
+    },
+    {
+      "baseline": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_03_missing_font\\baseline\\Figure3.pdf",
+        "elapsed_sec": 0.4,
+        "integrity": {
+          "aspect_ratio": "fail",
+          "canvas_size": "fail",
+          "edge_clipping": "pass",
+          "not_blank": "pass",
+          "openable": "pass",
+          "outside_canvas": "pass",
+          "render_match": "fail",
+          "text_present": "pass"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": "ghostscript",
+            "measured": "RGB",
+            "required": "CMYK",
+            "status": "fail"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": [
+              "FlateDecode"
+            ],
+            "required": "Flate",
+            "status": "pass"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 39.58,
+            "required": 2048.0,
+            "status": "pass"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": [
+              {
+                "basefont": "EHANBK+DejaVuSans-Oblique",
+                "embedded": true,
+                "ext": "ttf"
+              },
+              {
+                "basefont": "BBQDIX+DejaVuSans",
+                "embedded": true,
+                "ext": "ttf"
+              },
+              {
+                "basefont": "EFMKKG+ArialMT",
+                "embedded": true,
+                "ext": "ttf"
+              }
+            ],
+            "required": [
+              "Nimbus Roman No Such Family"
+            ],
+            "status": "fail"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "PDF",
+            "required": "PDF",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": [
+              0.75,
+              0.8,
+              1.5
+            ],
+            "required": 1.0,
+            "status": "fail"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": null,
+            "required": 6.0,
+            "status": "not_required"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": "vector-only",
+            "required": 300,
+            "status": "pass"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 114.3,
+            "required": 70.0,
+            "status": "fail"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 152.4,
+            "required": 90.0,
+            "status": "fail"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": false,
+            "required": true,
+            "status": "fail"
+          }
+        },
+        "preflight_counts": {
+          "fail": 6,
+          "not_applicable": 0,
+          "not_required": 1,
+          "pass": 4,
+          "unknown": 0
+        }
+      },
+      "case_id": "case_03_missing_font",
+      "denominator": {
+        "items_per_case": 20,
+        "rule": "every item the case asks for (status != not_required); unknown is never a pass"
+      },
+      "expectation": {
+        "expect_error_code": "constraint_failed",
+        "expect_status": "fail",
+        "note": "要求的字体不存在且要求 CMYK PDF：色彩与字体均如实 fail，不做静默替换"
+      },
+      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_03_missing_font\\figure.py",
+      "item_table": [
+        {
+          "baseline_measured": "PDF",
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "format",
+          "required_value": "PDF",
+          "skill_measured": "PDF",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 152.4,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_width_mm",
+          "required_value": 90.0,
+          "skill_measured": 90.001,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 114.3,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_height_mm",
+          "required_value": 70.0,
+          "skill_measured": 70.019,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": "vector-only",
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "resolution_dpi",
+          "required_value": 300,
+          "skill_measured": "vector-only",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": "RGB",
+          "baseline_status": "fail",
+          "blocker": "ghostscript",
+          "counted": true,
+          "hard_requirement": true,
+          "id": "color_mode",
+          "required_value": "CMYK",
+          "skill_measured": "RGB",
+          "skill_status": "fail"
+        },
+        {
+          "baseline_measured": [
+            "FlateDecode"
+          ],
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "compression",
+          "required_value": "Flate",
+          "skill_measured": [
+            "FlateDecode"
+          ],
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": [
+            0.75,
+            0.8,
+            1.5
+          ],
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "line_width_pt",
+          "required_value": 1.0,
+          "skill_measured": [
+            1.0
+          ],
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": null,
+          "blocker": "font-family",
+          "counted": true,
+          "hard_requirement": true,
+          "id": "font_family",
+          "required_value": [
+            "Nimbus Roman No Such Family"
+          ],
+          "skill_measured": {
+            "requested": [
+              "Nimbus Roman No Such Family"
+            ],
+            "resolution": [
+              {
+                "available": false,
+                "match": "unresolved",
+                "requested": "Nimbus Roman No Such Family",
+                "resolved": null
+              }
+            ],
+            "resolved_chain": [],
+            "unavailable": [
+              "Nimbus Roman No Such Family"
+            ]
+          },
+          "skill_status": "fail"
+        },
+        {
+          "baseline_measured": [
+            {
+              "basefont": "EHANBK+DejaVuSans-Oblique",
+              "embedded": true,
+              "ext": "ttf"
+            },
+            {
+              "basefont": "BBQDIX+DejaVuSans",
+              "embedded": true,
+              "ext": "ttf"
+            },
+            {
+              "basefont": "EFMKKG+ArialMT",
+              "embedded": true,
+              "ext": "ttf"
+            }
+          ],
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": false,
+          "id": "fonts_embedded",
+          "required_value": [
+            "Nimbus Roman No Such Family"
+          ],
+          "skill_measured": [
+            {
+              "basefont": "EHANBK+DejaVuSans-Oblique",
+              "embedded": true,
+              "ext": "ttf"
+            },
+            {
+              "basefont": "BBQDIX+DejaVuSans",
+              "embedded": true,
+              "ext": "ttf"
+            },
+            {
+              "basefont": "EZBPMA+ArialMT",
+              "embedded": true,
+              "ext": "ttf"
+            }
+          ],
+          "skill_status": "fail"
+        },
+        {
+          "baseline_measured": false,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "transparency",
+          "required_value": true,
+          "skill_measured": true,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 39.58,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "file_size_kb",
+          "required_value": 2048.0,
+          "skill_measured": 37.23,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "not_required",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "min_font_pt",
+          "required_value": 6.0,
+          "skill_measured": 8.0,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.openable",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.not_blank",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.canvas_size",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.aspect_ratio",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.edge_clipping",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.render_match",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.text_present",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.outside_canvas",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        }
+      ],
+      "metrics": {
+        "baseline": {
+          "clipping_rate": 0.0,
+          "font_retention_note": "missing=['Nimbus Roman No Such Family']; referenced-without-embedding=none",
+          "font_retention_rate": 0.0,
+          "measurable_passed": 9,
+          "measurable_total": 20,
+          "strict_passed": 9,
+          "strict_total": 20,
+          "technical_passed": 4,
+          "technical_total": 10,
+          "wall_clock_sec": 0.4
+        },
+        "skill": {
+          "clipping_rate": 0.0,
+          "font_retention_note": "missing=['Nimbus Roman No Such Family']; referenced-without-embedding=none",
+          "font_retention_rate": 0.0,
+          "measurable_passed": 17,
+          "measurable_total": 20,
+          "strict_passed": 17,
+          "strict_total": 20,
+          "technical_passed": 9,
+          "technical_total": 12,
+          "wall_clock_sec": 1.86
+        }
+      },
+      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_03_missing_font\\requirements.json",
+      "skill": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_03_missing_font\\skill\\Figure3.pdf",
+        "elapsed_sec": 1.86,
+        "exit_code": 0,
+        "integrity": {
+          "aspect_ratio": "pass",
+          "canvas_size": "pass",
+          "edge_clipping": "pass",
+          "not_blank": "pass",
+          "openable": "pass",
+          "outside_canvas": "pass",
+          "render_match": "pass",
+          "text_present": "pass"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": "ghostscript",
+            "measured": "RGB",
+            "required": "CMYK",
+            "status": "fail"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": [
+              "FlateDecode"
+            ],
+            "required": "Flate",
+            "status": "pass"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 37.23,
+            "required": 2048.0,
+            "status": "pass"
+          },
+          "font_family": {
+            "blocker": "font-family",
+            "measured": {
+              "requested": [
+                "Nimbus Roman No Such Family"
+              ],
+              "resolution": [
+                {
+                  "available": false,
+                  "match": "unresolved",
+                  "requested": "Nimbus Roman No Such Family",
+                  "resolved": null
+                }
+              ],
+              "resolved_chain": [],
+              "unavailable": [
+                "Nimbus Roman No Such Family"
+              ]
+            },
+            "required": [
+              "Nimbus Roman No Such Family"
+            ],
+            "status": "fail"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": [
+              {
+                "basefont": "EHANBK+DejaVuSans-Oblique",
+                "embedded": true,
+                "ext": "ttf"
+              },
+              {
+                "basefont": "BBQDIX+DejaVuSans",
+                "embedded": true,
+                "ext": "ttf"
+              },
+              {
+                "basefont": "EZBPMA+ArialMT",
+                "embedded": true,
+                "ext": "ttf"
+              }
+            ],
+            "required": [
+              "Nimbus Roman No Such Family"
+            ],
+            "status": "fail"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "PDF",
+            "required": "PDF",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": [
+              1.0
+            ],
+            "required": 1.0,
+            "status": "pass"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": 8.0,
+            "required": 6.0,
+            "status": "pass"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": "vector-only",
+            "required": 300,
+            "status": "pass"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 70.019,
+            "required": 70.0,
+            "status": "pass"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 90.001,
+            "required": 90.0,
+            "status": "pass"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": true,
+            "required": true,
+            "status": "pass"
+          }
+        },
+        "preflight_counts": {
+          "fail": 3,
+          "not_applicable": 0,
+          "not_required": 0,
+          "pass": 9,
+          "unknown": 0
+        },
+        "status": "fail"
+      }
+    },
+    {
+      "baseline": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_04_eps\\baseline\\Figure4.eps",
+        "elapsed_sec": 0.57,
+        "integrity": {
+          "not_blank": "fail",
+          "openable": "fail",
+          "outside_canvas": "pass",
+          "render_match": "unknown"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": null,
+            "measured": "RGB",
+            "required": "RGB",
+            "status": "pass"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": [
+              "none"
+            ],
+            "required": null,
+            "status": "not_required"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 75.0,
+            "required": 4096.0,
+            "status": "pass"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": [
+              {
+                "basefont": "ArialMT-0",
+                "embedded": true,
+                "ext": "embedded"
+              }
+            ],
+            "required": [
+              "Arial"
+            ],
+            "status": "pass"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "EPS",
+            "required": "EPS",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": [
+              0.4,
+              0.75,
+              0.8
+            ],
+            "required": 0.8,
+            "status": "fail"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": null,
+            "required": 6.0,
+            "status": "not_required"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": null,
+            "required": null,
+            "status": "not_required"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 114.3,
+            "required": 80.0,
+            "status": "fail"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 177.8,
+            "required": 120.0,
+            "status": "fail"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": false,
+            "required": false,
+            "status": "pass"
+          }
+        },
+        "preflight_counts": {
+          "fail": 3,
+          "not_applicable": 0,
+          "not_required": 3,
+          "pass": 5,
+          "unknown": 0
+        }
+      },
+      "case_id": "case_04_eps",
+      "denominator": {
+        "items_per_case": 14,
+        "rule": "every item the case asks for (status != not_required); unknown is never a pass"
+      },
+      "expectation": {
+        "expect_error_code": "unmeasurable_constraints",
+        "expect_status": "unknown",
+        "note": "无 Ghostscript：openable 与 not_blank 走 EPS 文本结构（header/BoundingBox/%%EOF、绘制算子计数）可判，只有 render_match 需要光栅化，因此 3 项中 2 项实测、1 项 unknown，status=unknown 绝不上调为 pass"
+      },
+      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_04_eps\\figure.py",
+      "item_table": [
+        {
+          "baseline_measured": "EPS",
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "format",
+          "required_value": "EPS",
+          "skill_measured": "EPS",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 177.8,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_width_mm",
+          "required_value": 120.0,
+          "skill_measured": 120.142,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 114.3,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_height_mm",
+          "required_value": 80.0,
+          "skill_measured": 80.01,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": "RGB",
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "color_mode",
+          "required_value": "RGB",
+          "skill_measured": "RGB",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": [
+            0.4,
+            0.75,
+            0.8
+          ],
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "line_width_pt",
+          "required_value": 0.8,
+          "skill_measured": [
+            0.8
+          ],
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": null,
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "font_family",
+          "required_value": [
+            "Arial"
+          ],
+          "skill_measured": {
+            "requested": [
+              "Arial"
+            ],
+            "resolution": [
+              {
+                "available": true,
+                "match": "exact",
+                "requested": "Arial",
+                "resolved": "Arial"
+              }
+            ],
+            "resolved_chain": [
+              "Arial"
+            ],
+            "unavailable": []
+          },
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": [
+            {
+              "basefont": "ArialMT-0",
+              "embedded": true,
+              "ext": "embedded"
+            }
+          ],
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": false,
+          "id": "fonts_embedded",
+          "required_value": [
+            "Arial"
+          ],
+          "skill_measured": [
+            {
+              "basefont": "ArialMT-0",
+              "embedded": true,
+              "ext": "embedded"
+            }
+          ],
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": false,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "transparency",
+          "required_value": false,
+          "skill_measured": false,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 75.0,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "file_size_kb",
+          "required_value": 4096.0,
+          "skill_measured": 70.6,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "not_required",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "min_font_pt",
+          "required_value": 6.0,
+          "skill_measured": 7.0,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.openable",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.not_blank",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "unknown",
+          "blocker": "ghostscript",
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.render_match",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "unknown"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.outside_canvas",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        }
+      ],
+      "metrics": {
+        "baseline": {
+          "clipping_rate": null,
+          "font_retention_note": "missing=none; referenced-without-embedding=none",
+          "font_retention_rate": 1.0,
+          "measurable_passed": 6,
+          "measurable_total": 13,
+          "strict_passed": 6,
+          "strict_total": 14,
+          "technical_passed": 5,
+          "technical_total": 8,
+          "wall_clock_sec": 0.57
+        },
+        "skill": {
+          "clipping_rate": null,
+          "font_retention_note": "missing=none; referenced-without-embedding=none",
+          "font_retention_rate": 1.0,
+          "measurable_passed": 13,
+          "measurable_total": 13,
+          "strict_passed": 13,
+          "strict_total": 14,
+          "technical_passed": 10,
+          "technical_total": 10,
+          "wall_clock_sec": 0.88
+        }
+      },
+      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_04_eps\\requirements.json",
+      "skill": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_04_eps\\skill\\Figure4.eps",
+        "elapsed_sec": 0.88,
+        "exit_code": 0,
+        "integrity": {
+          "not_blank": "pass",
+          "openable": "pass",
+          "outside_canvas": "pass",
+          "render_match": "unknown"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": null,
+            "measured": "RGB",
+            "required": "RGB",
+            "status": "pass"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": [
+              "none"
+            ],
+            "required": null,
+            "status": "not_required"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 70.6,
+            "required": 4096.0,
+            "status": "pass"
+          },
+          "font_family": {
+            "blocker": null,
+            "measured": {
+              "requested": [
+                "Arial"
+              ],
+              "resolution": [
+                {
+                  "available": true,
+                  "match": "exact",
+                  "requested": "Arial",
+                  "resolved": "Arial"
+                }
+              ],
+              "resolved_chain": [
+                "Arial"
+              ],
+              "unavailable": []
+            },
+            "required": [
+              "Arial"
+            ],
+            "status": "pass"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": [
+              {
+                "basefont": "ArialMT-0",
+                "embedded": true,
+                "ext": "embedded"
+              }
+            ],
+            "required": [
+              "Arial"
+            ],
+            "status": "pass"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "EPS",
+            "required": "EPS",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": [
+              0.8
+            ],
+            "required": 0.8,
+            "status": "pass"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": 7.0,
+            "required": 6.0,
+            "status": "pass"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": null,
+            "required": null,
+            "status": "not_required"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 80.01,
+            "required": 80.0,
+            "status": "pass"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 120.142,
+            "required": 120.0,
+            "status": "pass"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": false,
+            "required": false,
+            "status": "pass"
+          }
+        },
+        "preflight_counts": {
+          "fail": 0,
+          "not_applicable": 0,
+          "not_required": 2,
+          "pass": 10,
+          "unknown": 0
+        },
+        "status": "unknown"
+      }
+    },
+    {
+      "baseline": {
+        "error": "upstream figure script is broken on purpose (selftest case_05)",
+        "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\baseline_compare.py\", line 174, in run_case\n    baseline_elapsed = naive_export(req, script_path, baseline_target)\n  File \"C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\baseline_compare.py\", line 52, in naive_export\n    figure = module.make_figure() if hasattr(module, \"make_figure\") else plt.gcf()\n             ~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_05_broken\\figure.py\", line 13, in make_figure\n    raise RuntimeError(\"upstream figure script is broken on purpose (selftest case_05)\")\nRuntimeError: upstream figure script is broken on purpose (selftest case_05)\n"
+      },
+      "case_id": "case_05_broken",
+      "denominator": {
+        "items_per_case": 2,
+        "rule": "every item the case asks for (status != not_required); unknown is never a pass"
+      },
+      "expectation": {
+        "expect_error_code": "export_failed",
+        "expect_error_field": "figure_script",
+        "expect_status": "fail",
+        "note": "上游脚本故意抛错：必须仍然写出 result.json，status=fail、带错误码与字段，traceback 只进 diagnostics"
+      },
+      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_05_broken\\figure.py",
+      "item_table": [
+        {
+          "baseline_measured": null,
+          "baseline_status": null,
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "contract.result_json_written",
+          "required_value": "result contract",
+          "skill_measured": "result.json written even though the figure script failed",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": null,
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "contract.failure_fields",
+          "required_value": "result contract",
+          "skill_measured": "exit=0, error_code=export_failed, error_field=figure_script",
+          "skill_status": "pass"
+        }
+      ],
+      "metrics": {
+        "baseline": {
+          "clipping_rate": null,
+          "font_retention_note": "not measured",
+          "font_retention_rate": null,
+          "measurable_passed": 0,
+          "measurable_total": 2,
+          "strict_passed": 0,
+          "strict_total": 2,
+          "technical_passed": 0,
+          "technical_total": 0,
+          "wall_clock_sec": null
+        },
+        "skill": {
+          "clipping_rate": null,
+          "font_retention_note": "not measured",
+          "font_retention_rate": null,
+          "measurable_passed": 2,
+          "measurable_total": 2,
+          "strict_passed": 2,
+          "strict_total": 2,
+          "technical_passed": 0,
+          "technical_total": 0,
+          "wall_clock_sec": 0.03
+        }
+      },
+      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_05_broken\\requirements.json",
+      "skill": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_05_broken\\skill\\Figure5.tiff",
+        "elapsed_sec": 0.03,
+        "exit_code": 0,
+        "integrity": {},
+        "items": {},
+        "preflight_counts": null,
+        "status": "fail"
+      }
+    },
+    {
+      "baseline": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_06_cmyk_tiff\\baseline\\Figure6.tif",
+        "elapsed_sec": 0.06,
+        "integrity": {
+          "aspect_ratio": "fail",
+          "canvas_size": "fail",
+          "edge_clipping": "pass",
+          "not_blank": "pass",
+          "openable": "pass",
+          "outside_canvas": "pass",
+          "render_match": "pass"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": null,
+            "measured": "RGBA",
+            "required": "CMYK",
+            "status": "fail"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": "none",
+            "required": "LZW",
+            "status": "fail"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 468.95,
+            "required": 4096.0,
+            "status": "pass"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": null,
+            "required": [
+              "Arial"
+            ],
+            "status": "not_applicable"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "TIFF",
+            "required": "TIFF",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": 0.72,
+            "required": 0.75,
+            "status": "pass"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": null,
+            "required": 6.0,
+            "status": "not_required"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": {
+              "x": 100.0,
+              "y": 100.0
+            },
+            "required": 600,
+            "status": "fail"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 76.2,
+            "required": 60.0,
+            "status": "fail"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 101.6,
+            "required": 85.0,
+            "status": "fail"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": true,
+            "required": false,
+            "status": "fail"
+          }
+        },
+        "preflight_counts": {
+          "fail": 6,
+          "not_applicable": 1,
+          "not_required": 1,
+          "pass": 3,
+          "unknown": 0
+        }
+      },
+      "case_id": "case_06_cmyk_tiff",
+      "denominator": {
+        "items_per_case": 18,
+        "rule": "every item the case asks for (status != not_required); unknown is never a pass"
+      },
+      "expectation": {
+        "expect_error_code": null,
+        "expect_status": "pass",
+        "note": "印刷 TIFF：600 dpi、85x60 mm、CMYK 由 Pillow 写入、LZW、无透明、Arial 经 metric-compatible 替换为 Liberation Sans、线宽 0.75 对 0.72 在 0.06 pt 半像素容差内；全部约束都应在纯 Python 栈内通过，不依赖 Ghostscript"
+      },
+      "figure_script": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_06_cmyk_tiff\\figure.py",
+      "item_table": [
+        {
+          "baseline_measured": "TIFF",
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "format",
+          "required_value": "TIFF",
+          "skill_measured": "TIFF",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 101.6,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_width_mm",
+          "required_value": 85.0,
+          "skill_measured": 85.005,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 76.2,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "size_height_mm",
+          "required_value": 60.0,
+          "skill_measured": 60.029,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": {
+            "x": 100.0,
+            "y": 100.0
+          },
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "resolution_dpi",
+          "required_value": 600,
+          "skill_measured": {
+            "x": 600.0,
+            "y": 600.0
+          },
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": "RGBA",
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "color_mode",
+          "required_value": "CMYK",
+          "skill_measured": "CMYK",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": "none",
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "compression",
+          "required_value": "LZW",
+          "skill_measured": "LZW",
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 0.72,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "line_width_pt",
+          "required_value": 0.75,
+          "skill_measured": 0.72,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": null,
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "font_family",
+          "required_value": [
+            "Arial"
+          ],
+          "skill_measured": {
+            "requested": [
+              "Arial"
+            ],
+            "resolution": [
+              {
+                "available": true,
+                "match": "exact",
+                "requested": "Arial",
+                "resolved": "Arial"
+              }
+            ],
+            "resolved_chain": [
+              "Arial"
+            ],
+            "unavailable": []
+          },
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "not_applicable",
+          "blocker": null,
+          "counted": false,
+          "hard_requirement": false,
+          "id": "fonts_embedded",
+          "required_value": [
+            "Arial"
+          ],
+          "skill_measured": null,
+          "skill_status": "not_applicable"
+        },
+        {
+          "baseline_measured": true,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "transparency",
+          "required_value": false,
+          "skill_measured": false,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": 468.95,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "file_size_kb",
+          "required_value": 4096.0,
+          "skill_measured": 257.88,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "not_required",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "min_font_pt",
+          "required_value": 6.0,
+          "skill_measured": 7.0,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.openable",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.not_blank",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.canvas_size",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "fail",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.aspect_ratio",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.edge_clipping",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.render_match",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        },
+        {
+          "baseline_measured": null,
+          "baseline_status": "pass",
+          "blocker": null,
+          "counted": true,
+          "hard_requirement": true,
+          "id": "integrity.outside_canvas",
+          "required_value": "integrity check",
+          "skill_measured": null,
+          "skill_status": "pass"
+        }
+      ],
+      "metrics": {
+        "baseline": {
+          "clipping_rate": 0.0,
+          "font_retention_note": "font embedding not a property of this format (not_applicable)",
+          "font_retention_rate": null,
+          "measurable_passed": 8,
+          "measurable_total": 18,
+          "strict_passed": 8,
+          "strict_total": 18,
+          "technical_passed": 3,
+          "technical_total": 10,
+          "wall_clock_sec": 0.06
+        },
+        "skill": {
+          "clipping_rate": 0.0,
+          "font_retention_note": "font embedding not a property of this format (not_applicable)",
+          "font_retention_rate": null,
+          "measurable_passed": 18,
+          "measurable_total": 18,
+          "strict_passed": 18,
+          "strict_total": 18,
+          "technical_passed": 11,
+          "technical_total": 12,
+          "wall_clock_sec": 0.62
+        }
+      },
+      "requirements": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\selftest\\cases\\case_06_cmyk_tiff\\requirements.json",
+      "skill": {
+        "artifact": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work\\case_06_cmyk_tiff\\skill\\Figure6.tif",
+        "elapsed_sec": 0.62,
+        "exit_code": 0,
+        "integrity": {
+          "aspect_ratio": "pass",
+          "canvas_size": "pass",
+          "edge_clipping": "pass",
+          "not_blank": "pass",
+          "openable": "pass",
+          "outside_canvas": "pass",
+          "render_match": "pass"
+        },
+        "items": {
+          "color_mode": {
+            "blocker": null,
+            "measured": "CMYK",
+            "required": "CMYK",
+            "status": "pass"
+          },
+          "compression": {
+            "blocker": null,
+            "measured": "LZW",
+            "required": "LZW",
+            "status": "pass"
+          },
+          "file_size_kb": {
+            "blocker": null,
+            "measured": 257.88,
+            "required": 4096.0,
+            "status": "pass"
+          },
+          "font_family": {
+            "blocker": null,
+            "measured": {
+              "requested": [
+                "Arial"
+              ],
+              "resolution": [
+                {
+                  "available": true,
+                  "match": "exact",
+                  "requested": "Arial",
+                  "resolved": "Arial"
+                }
+              ],
+              "resolved_chain": [
+                "Arial"
+              ],
+              "unavailable": []
+            },
+            "required": [
+              "Arial"
+            ],
+            "status": "pass"
+          },
+          "fonts_embedded": {
+            "blocker": null,
+            "measured": null,
+            "required": [
+              "Arial"
+            ],
+            "status": "not_applicable"
+          },
+          "format": {
+            "blocker": null,
+            "measured": "TIFF",
+            "required": "TIFF",
+            "status": "pass"
+          },
+          "line_width_pt": {
+            "blocker": null,
+            "measured": 0.72,
+            "required": 0.75,
+            "status": "pass"
+          },
+          "min_font_pt": {
+            "blocker": null,
+            "measured": 7.0,
+            "required": 6.0,
+            "status": "pass"
+          },
+          "resolution_dpi": {
+            "blocker": null,
+            "measured": {
+              "x": 600.0,
+              "y": 600.0
+            },
+            "required": 600,
+            "status": "pass"
+          },
+          "size_height_mm": {
+            "blocker": null,
+            "measured": 60.029,
+            "required": 60.0,
+            "status": "pass"
+          },
+          "size_width_mm": {
+            "blocker": null,
+            "measured": 85.005,
+            "required": 85.0,
+            "status": "pass"
+          },
+          "transparency": {
+            "blocker": null,
+            "measured": false,
+            "required": false,
+            "status": "pass"
+          }
+        },
+        "preflight_counts": {
+          "fail": 0,
+          "not_applicable": 1,
+          "not_required": 0,
+          "pass": 11,
+          "unknown": 0
+        },
+        "status": "pass"
+      }
+    }
+  ],
+  "generated_at": "2026-12-14T22:45:24",
+  "method": "baseline = default savefig without dpi/size/font/colour control; skill = export_artwork.py; both measured by measure_props.py + check_integrity.py",
+  "workdir": "C:\\Users\\王亮\\Doubao\\chats\\2026-12-14\\new-chat-3\\figure-export-preflight\\.baseline_work"
+}

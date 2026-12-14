@@ -1,0 +1,14 @@
+{
+  "case_id": "case_05_broken",
+  "file_name": "Figure5.tiff",
+  "format": "TIFF",
+  "physical_size": {
+    "width_mm": 85,
+    "height_mm": 60
+  },
+  "dpi": 600,
+  "color_mode": "RGB",
+  "compression": "LZW",
+  "fonts": ["Arial"],
+  "transparency": false
+}

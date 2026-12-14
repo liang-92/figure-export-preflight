@@ -1,0 +1,25 @@
+{
+  "case_id": "case_01_normal",
+  "file_name": "Figure1.tiff",
+  "format": "TIFF",
+  "physical_size": {
+    "width_mm": 85,
+    "height_mm": 60
+  },
+  "dpi": 600,
+  "color_mode": "RGB",
+  "compression": "LZW",
+  "fonts": ["Arial"],
+  "transparency": false,
+  "line_width_pt": 0.75,
+  "max_file_size_kb": 4096,
+  "output_contract": {
+    "case_id": {"type": "string"},
+    "artifact": {"type": "string"},
+    "preflight_path": {"type": "string"},
+    "status": {"type": "string"},
+    "all_pass": {"type": "boolean"},
+    "items": {"type": "object"},
+    "limits": {"type": "array"}
+  }
+}

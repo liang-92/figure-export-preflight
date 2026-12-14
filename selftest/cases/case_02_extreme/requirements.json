@@ -1,0 +1,16 @@
+{
+  "case_id": "case_02_extreme",
+  "file_name": "Figure2.tif",
+  "format": "TIFF",
+  "physical_size": {
+    "width_mm": 35,
+    "height_mm": 25
+  },
+  "dpi": 1200,
+  "color_mode": "CMYK",
+  "compression": "LZW",
+  "fonts": ["Arial"],
+  "transparency": false,
+  "line_width_pt": 0.5,
+  "max_file_size_kb": 4096
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "case_03_missing_font",
+  "file_name": "Figure3.pdf",
+  "format": "PDF",
+  "physical_size": {
+    "width_mm": 90,
+    "height_mm": 70
+  },
+  "dpi": 300,
+  "color_mode": "CMYK",
+  "compression": "Flate",
+  "fonts": ["Nimbus Roman No Such Family"],
+  "transparency": true,
+  "line_width_pt": 1.0,
+  "max_file_size_kb": 2048
+}

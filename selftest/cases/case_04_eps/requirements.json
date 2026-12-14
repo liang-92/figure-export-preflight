@@ -1,0 +1,14 @@
+{
+  "case_id": "case_04_eps",
+  "file_name": "Figure4.eps",
+  "format": "EPS",
+  "physical_size": {
+    "width_mm": 120,
+    "height_mm": 80
+  },
+  "color_mode": "RGB",
+  "fonts": ["Arial"],
+  "transparency": false,
+  "line_width_pt": 0.8,
+  "max_file_size_kb": 4096
+}

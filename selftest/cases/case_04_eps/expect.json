@@ -1,0 +1,5 @@
+{
+  "expect_status": "unknown",
+  "expect_error_code": "unmeasurable_constraints",
+  "note": "无 Ghostscript：openable 与 not_blank 走 EPS 文本结构（header/BoundingBox/%%EOF、绘制算子计数）可判，只有 render_match 需要光栅化，因此 3 项中 2 项实测、1 项 unknown，status=unknown 绝不上调为 pass"
+}

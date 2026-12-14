@@ -1,0 +1,5 @@
+{
+  "expect_status": "pass",
+  "expect_error_code": null,
+  "note": "规格齐全、无冲突：几何、dpi、色彩、压缩、线宽、最小字号与渲染回归都应通过"
+}

@@ -1,0 +1,17 @@
+{
+  "expect_status": "fail",
+  "expect_error_code": "constraint_failed",
+  "expect_failed_ids": [
+    "integrity.edge_clipping"
+  ],
+  "note": "35x25 mm 装三栏 + 7 pt 起排：降到 6 pt 下限后仍贴边，按地板拒绝继续缩字，报 fail 并说明无法在不违反最小字号的前提下容纳",
+  "construction": {
+    "kind": "deliberately built adversarial negative, not a platform case",
+    "base_script": "selftest/cases/case_02_extreme/figure.py (matplotlib, figsize 8 x 5 in, 1 x 3 axes, 7 pt ticks, 8 pt labels)",
+    "inputs": "35 x 25 mm TIFF, 1200 dpi, CMYK, LZW, Arial, line width 0.5 pt, 3 panels",
+    "why_it_must_fail": "the exporter only reduces type and re-tightens the same 1 x 3 grid; at the 6.0 pt floor each panel is about 10 mm wide and still carries a ylabel plus tick labels, so the grid cannot fit 35 mm without either dropping below the floor or cropping. The run records 4 shrink steps (scale 0.522), six text artists at 6.0 pt, and 21.224 pt of overflow at integrity.edge_clipping.",
+    "reproduce": "python export_artwork.py selftest/cases/case_02_extreme/requirements.json selftest/cases/case_02_extreme/figure.py <out>",
+    "scope": "unsatisfiable under the default invariant (>= 6 pt and no cropping); --allow-restructure changes the grid to one column and passes, which is why this is a boundary case rather than a claim of physical impossibility",
+    "counted_in_positive_compliance": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "case_06_cmyk_tiff",
+  "file_name": "Figure6.tif",
+  "format": "TIFF",
+  "physical_size": {
+    "width_mm": 85.0,
+    "height_mm": 60.0
+  },
+  "dpi": 600,
+  "color_mode": "CMYK",
+  "compression": "LZW",
+  "fonts": ["Arial"],
+  "transparency": false,
+  "line_width_pt": 0.75,
+  "max_file_size_kb": 4096
+}

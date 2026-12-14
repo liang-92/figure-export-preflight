@@ -1,0 +1,5 @@
+{
+  "expect_status": "fail",
+  "expect_error_code": "constraint_failed",
+  "note": "要求的字体不存在且要求 CMYK PDF：色彩与字体均如实 fail，不做静默替换"
+}

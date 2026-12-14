@@ -1,0 +1,6 @@
+{
+  "expect_status": "fail",
+  "expect_error_code": "export_failed",
+  "expect_error_field": "figure_script",
+  "note": "上游脚本故意抛错：必须仍然写出 result.json，status=fail、带错误码与字段，traceback 只进 diagnostics"
+}

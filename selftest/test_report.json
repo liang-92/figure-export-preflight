@@ -1,0 +1,610 @@
+{
+  "cases": [
+    {
+      "byte_identical": true,
+      "case_id": "case_01_normal",
+      "contract_ok": true,
+      "distinct_fingerprints": 1,
+      "distinct_hashes": [
+        "4832c1c5901f56ab9dc8db400bb0d698cafb64000b5a25a2fe73473e8c85b680"
+      ],
+      "expectation": {
+        "expect_error_code": null,
+        "expect_status": "pass",
+        "note": "规格齐全、无冲突：几何、dpi、色彩、压缩、线宽、最小字号与渲染回归都应通过"
+      },
+      "expectation_met": true,
+      "final_all_pass": true,
+      "final_error_code": null,
+      "final_status": "pass",
+      "idempotent": true,
+      "runs": [
+        {
+          "all_pass": true,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_01_normal\\Figure1.tiff",
+          "artifact_sha256": "4832c1c5901f56ab9dc8db400bb0d698cafb64000b5a25a2fe73473e8c85b680",
+          "content_fingerprint": "6e92bb998c56e0d3bc3ee402224c110920285297721b0bb34642f69b3a8be59b",
+          "elapsed_sec": 1.44,
+          "error": null,
+          "error_code": null,
+          "error_field": null,
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 7,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 1,
+            "not_required": 0,
+            "pass": 11,
+            "unknown": 0
+          },
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "all_pass": true,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_01_normal\\Figure1.tiff",
+          "artifact_sha256": "4832c1c5901f56ab9dc8db400bb0d698cafb64000b5a25a2fe73473e8c85b680",
+          "content_fingerprint": "6e92bb998c56e0d3bc3ee402224c110920285297721b0bb34642f69b3a8be59b",
+          "elapsed_sec": 0.73,
+          "error": null,
+          "error_code": null,
+          "error_field": null,
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 7,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 1,
+            "not_required": 0,
+            "pass": 11,
+            "unknown": 0
+          },
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "all_pass": true,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_01_normal\\Figure1.tiff",
+          "artifact_sha256": "4832c1c5901f56ab9dc8db400bb0d698cafb64000b5a25a2fe73473e8c85b680",
+          "content_fingerprint": "6e92bb998c56e0d3bc3ee402224c110920285297721b0bb34642f69b3a8be59b",
+          "elapsed_sec": 0.84,
+          "error": null,
+          "error_code": null,
+          "error_field": null,
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 7,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 1,
+            "not_required": 0,
+            "pass": 11,
+            "unknown": 0
+          },
+          "run": 3,
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "byte_identical": true,
+      "case_id": "case_02_extreme",
+      "contract_ok": null,
+      "distinct_fingerprints": 1,
+      "distinct_hashes": [
+        "e8261b281476e00cf143fa268891873cf4265e7adc50ac44c7035728e7c07479"
+      ],
+      "expectation": {
+        "construction": {
+          "base_script": "selftest/cases/case_02_extreme/figure.py (matplotlib, figsize 8 x 5 in, 1 x 3 axes, 7 pt ticks, 8 pt labels)",
+          "counted_in_positive_compliance": false,
+          "inputs": "35 x 25 mm TIFF, 1200 dpi, CMYK, LZW, Arial, line width 0.5 pt, 3 panels",
+          "kind": "deliberately built adversarial negative, not a platform case",
+          "reproduce": "python export_artwork.py selftest/cases/case_02_extreme/requirements.json selftest/cases/case_02_extreme/figure.py <out>",
+          "scope": "unsatisfiable under the default invariant (>= 6 pt and no cropping); --allow-restructure changes the grid to one column and passes, which is why this is a boundary case rather than a claim of physical impossibility",
+          "why_it_must_fail": "the exporter only reduces type and re-tightens the same 1 x 3 grid; at the 6.0 pt floor each panel is about 10 mm wide and still carries a ylabel plus tick labels, so the grid cannot fit 35 mm without either dropping below the floor or cropping. The run records 4 shrink steps (scale 0.522), six text artists at 6.0 pt, and 21.224 pt of overflow at integrity.edge_clipping."
+        },
+        "expect_error_code": "constraint_failed",
+        "expect_failed_ids": [
+          "integrity.edge_clipping"
+        ],
+        "expect_status": "fail",
+        "note": "35x25 mm 装三栏 + 7 pt 起排：降到 6 pt 下限后仍贴边，按地板拒绝继续缩字，报 fail 并说明无法在不违反最小字号的前提下容纳"
+      },
+      "expectation_met": true,
+      "final_all_pass": false,
+      "final_error_code": "constraint_failed",
+      "final_status": "fail",
+      "idempotent": true,
+      "runs": [
+        {
+          "all_pass": false,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_02_extreme\\Figure2.tif",
+          "artifact_sha256": "e8261b281476e00cf143fa268891873cf4265e7adc50ac44c7035728e7c07479",
+          "content_fingerprint": "190a25db0fb88f16724290d0da521c216478cf50dbcca64e5e399c7c43e9c4fa",
+          "elapsed_sec": 2.03,
+          "error": null,
+          "error_code": "constraint_failed",
+          "error_field": "integrity.edge_clipping",
+          "exit_code": 0,
+          "failed_ids": [
+            "integrity.edge_clipping"
+          ],
+          "integrity_counts": {
+            "fail": 1,
+            "pass": 6,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 1,
+            "not_required": 0,
+            "pass": 11,
+            "unknown": 0
+          },
+          "run": 1,
+          "status": "fail"
+        },
+        {
+          "all_pass": false,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_02_extreme\\Figure2.tif",
+          "artifact_sha256": "e8261b281476e00cf143fa268891873cf4265e7adc50ac44c7035728e7c07479",
+          "content_fingerprint": "190a25db0fb88f16724290d0da521c216478cf50dbcca64e5e399c7c43e9c4fa",
+          "elapsed_sec": 2.08,
+          "error": null,
+          "error_code": "constraint_failed",
+          "error_field": "integrity.edge_clipping",
+          "exit_code": 0,
+          "failed_ids": [
+            "integrity.edge_clipping"
+          ],
+          "integrity_counts": {
+            "fail": 1,
+            "pass": 6,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 1,
+            "not_required": 0,
+            "pass": 11,
+            "unknown": 0
+          },
+          "run": 2,
+          "status": "fail"
+        },
+        {
+          "all_pass": false,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_02_extreme\\Figure2.tif",
+          "artifact_sha256": "e8261b281476e00cf143fa268891873cf4265e7adc50ac44c7035728e7c07479",
+          "content_fingerprint": "190a25db0fb88f16724290d0da521c216478cf50dbcca64e5e399c7c43e9c4fa",
+          "elapsed_sec": 2.16,
+          "error": null,
+          "error_code": "constraint_failed",
+          "error_field": "integrity.edge_clipping",
+          "exit_code": 0,
+          "failed_ids": [
+            "integrity.edge_clipping"
+          ],
+          "integrity_counts": {
+            "fail": 1,
+            "pass": 6,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 1,
+            "not_required": 0,
+            "pass": 11,
+            "unknown": 0
+          },
+          "run": 3,
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "byte_identical": true,
+      "case_id": "case_03_missing_font",
+      "contract_ok": null,
+      "distinct_fingerprints": 1,
+      "distinct_hashes": [
+        "550b082dffed64334cbad0813225ad4e0e379e03d3af98bb1b41969dd4c5b65a"
+      ],
+      "expectation": {
+        "expect_error_code": "constraint_failed",
+        "expect_status": "fail",
+        "note": "要求的字体不存在且要求 CMYK PDF：色彩与字体均如实 fail，不做静默替换"
+      },
+      "expectation_met": true,
+      "final_all_pass": false,
+      "final_error_code": "constraint_failed",
+      "final_status": "fail",
+      "idempotent": true,
+      "runs": [
+        {
+          "all_pass": false,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_03_missing_font\\Figure3.pdf",
+          "artifact_sha256": "550b082dffed64334cbad0813225ad4e0e379e03d3af98bb1b41969dd4c5b65a",
+          "content_fingerprint": "c757984b9c31d35b90a278c07383fd9209f868bf9caf49c7f003b483d95e8a21",
+          "elapsed_sec": 1.87,
+          "error": null,
+          "error_code": "constraint_failed",
+          "error_field": "color_mode,font_family,fonts_embedded",
+          "exit_code": 0,
+          "failed_ids": [
+            "color_mode",
+            "font_family",
+            "fonts_embedded"
+          ],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 8,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 3,
+            "not_applicable": 0,
+            "not_required": 0,
+            "pass": 9,
+            "unknown": 0
+          },
+          "run": 1,
+          "status": "fail"
+        },
+        {
+          "all_pass": false,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_03_missing_font\\Figure3.pdf",
+          "artifact_sha256": "550b082dffed64334cbad0813225ad4e0e379e03d3af98bb1b41969dd4c5b65a",
+          "content_fingerprint": "c757984b9c31d35b90a278c07383fd9209f868bf9caf49c7f003b483d95e8a21",
+          "elapsed_sec": 1.72,
+          "error": null,
+          "error_code": "constraint_failed",
+          "error_field": "color_mode,font_family,fonts_embedded",
+          "exit_code": 0,
+          "failed_ids": [
+            "color_mode",
+            "font_family",
+            "fonts_embedded"
+          ],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 8,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 3,
+            "not_applicable": 0,
+            "not_required": 0,
+            "pass": 9,
+            "unknown": 0
+          },
+          "run": 2,
+          "status": "fail"
+        },
+        {
+          "all_pass": false,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_03_missing_font\\Figure3.pdf",
+          "artifact_sha256": "550b082dffed64334cbad0813225ad4e0e379e03d3af98bb1b41969dd4c5b65a",
+          "content_fingerprint": "c757984b9c31d35b90a278c07383fd9209f868bf9caf49c7f003b483d95e8a21",
+          "elapsed_sec": 1.65,
+          "error": null,
+          "error_code": "constraint_failed",
+          "error_field": "color_mode,font_family,fonts_embedded",
+          "exit_code": 0,
+          "failed_ids": [
+            "color_mode",
+            "font_family",
+            "fonts_embedded"
+          ],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 8,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 3,
+            "not_applicable": 0,
+            "not_required": 0,
+            "pass": 9,
+            "unknown": 0
+          },
+          "run": 3,
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "byte_identical": true,
+      "case_id": "case_04_eps",
+      "contract_ok": null,
+      "distinct_fingerprints": 1,
+      "distinct_hashes": [
+        "f4c6a5536f450398637a4f1c4de8c47fdf6f51de0985f0f316efc3dd1764c283"
+      ],
+      "expectation": {
+        "expect_error_code": "unmeasurable_constraints",
+        "expect_status": "unknown",
+        "note": "无 Ghostscript：openable 与 not_blank 走 EPS 文本结构（header/BoundingBox/%%EOF、绘制算子计数）可判，只有 render_match 需要光栅化，因此 3 项中 2 项实测、1 项 unknown，status=unknown 绝不上调为 pass"
+      },
+      "expectation_met": true,
+      "final_all_pass": false,
+      "final_error_code": "unmeasurable_constraints",
+      "final_status": "unknown",
+      "idempotent": true,
+      "runs": [
+        {
+          "all_pass": false,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_04_eps\\Figure4.eps",
+          "artifact_sha256": "f4c6a5536f450398637a4f1c4de8c47fdf6f51de0985f0f316efc3dd1764c283",
+          "content_fingerprint": "45e584c54eaf99574ec90d47ab943bd1992946b221f30359b64c82534f5264fe",
+          "elapsed_sec": 0.79,
+          "error": null,
+          "error_code": "unmeasurable_constraints",
+          "error_field": "integrity.render_match",
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 3,
+            "unknown": 1
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 0,
+            "not_required": 2,
+            "pass": 10,
+            "unknown": 0
+          },
+          "run": 1,
+          "status": "unknown"
+        },
+        {
+          "all_pass": false,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_04_eps\\Figure4.eps",
+          "artifact_sha256": "f4c6a5536f450398637a4f1c4de8c47fdf6f51de0985f0f316efc3dd1764c283",
+          "content_fingerprint": "45e584c54eaf99574ec90d47ab943bd1992946b221f30359b64c82534f5264fe",
+          "elapsed_sec": 0.85,
+          "error": null,
+          "error_code": "unmeasurable_constraints",
+          "error_field": "integrity.render_match",
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 3,
+            "unknown": 1
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 0,
+            "not_required": 2,
+            "pass": 10,
+            "unknown": 0
+          },
+          "run": 2,
+          "status": "unknown"
+        },
+        {
+          "all_pass": false,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_04_eps\\Figure4.eps",
+          "artifact_sha256": "f4c6a5536f450398637a4f1c4de8c47fdf6f51de0985f0f316efc3dd1764c283",
+          "content_fingerprint": "45e584c54eaf99574ec90d47ab943bd1992946b221f30359b64c82534f5264fe",
+          "elapsed_sec": 0.8,
+          "error": null,
+          "error_code": "unmeasurable_constraints",
+          "error_field": "integrity.render_match",
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 3,
+            "unknown": 1
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 0,
+            "not_required": 2,
+            "pass": 10,
+            "unknown": 0
+          },
+          "run": 3,
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "byte_identical": false,
+      "case_id": "case_05_broken",
+      "contract_ok": null,
+      "distinct_fingerprints": 1,
+      "distinct_hashes": [],
+      "expectation": {
+        "expect_error_code": "export_failed",
+        "expect_error_field": "figure_script",
+        "expect_status": "fail",
+        "note": "上游脚本故意抛错：必须仍然写出 result.json，status=fail、带错误码与字段，traceback 只进 diagnostics"
+      },
+      "expectation_met": true,
+      "final_all_pass": false,
+      "final_error_code": "export_failed",
+      "final_status": "fail",
+      "idempotent": true,
+      "runs": [
+        {
+          "all_pass": false,
+          "artifact": null,
+          "artifact_sha256": null,
+          "content_fingerprint": null,
+          "elapsed_sec": 0.03,
+          "error": null,
+          "error_code": "export_failed",
+          "error_field": "figure_script",
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": null,
+          "preflight_counts": null,
+          "run": 1,
+          "status": "fail"
+        },
+        {
+          "all_pass": false,
+          "artifact": null,
+          "artifact_sha256": null,
+          "content_fingerprint": null,
+          "elapsed_sec": 0.03,
+          "error": null,
+          "error_code": "export_failed",
+          "error_field": "figure_script",
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": null,
+          "preflight_counts": null,
+          "run": 2,
+          "status": "fail"
+        },
+        {
+          "all_pass": false,
+          "artifact": null,
+          "artifact_sha256": null,
+          "content_fingerprint": null,
+          "elapsed_sec": 0.03,
+          "error": null,
+          "error_code": "export_failed",
+          "error_field": "figure_script",
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": null,
+          "preflight_counts": null,
+          "run": 3,
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "byte_identical": true,
+      "case_id": "case_06_cmyk_tiff",
+      "contract_ok": null,
+      "distinct_fingerprints": 1,
+      "distinct_hashes": [
+        "b98939259f072b7988611af2b5e3f6b0d378897bbda8dfe07f22e87b05bcbb43"
+      ],
+      "expectation": {
+        "expect_error_code": null,
+        "expect_status": "pass",
+        "note": "印刷 TIFF：600 dpi、85x60 mm、CMYK 由 Pillow 写入、LZW、无透明、Arial 经 metric-compatible 替换为 Liberation Sans、线宽 0.75 对 0.72 在 0.06 pt 半像素容差内；全部约束都应在纯 Python 栈内通过，不依赖 Ghostscript"
+      },
+      "expectation_met": true,
+      "final_all_pass": true,
+      "final_error_code": null,
+      "final_status": "pass",
+      "idempotent": true,
+      "runs": [
+        {
+          "all_pass": true,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_06_cmyk_tiff\\Figure6.tif",
+          "artifact_sha256": "b98939259f072b7988611af2b5e3f6b0d378897bbda8dfe07f22e87b05bcbb43",
+          "content_fingerprint": "2bab9889b6ac435114d87dae40bc2bfe112eee0ed5d7c6068f2e3cf9f2f6b783",
+          "elapsed_sec": 0.62,
+          "error": null,
+          "error_code": null,
+          "error_field": null,
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 7,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 1,
+            "not_required": 0,
+            "pass": 11,
+            "unknown": 0
+          },
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "all_pass": true,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_06_cmyk_tiff\\Figure6.tif",
+          "artifact_sha256": "b98939259f072b7988611af2b5e3f6b0d378897bbda8dfe07f22e87b05bcbb43",
+          "content_fingerprint": "2bab9889b6ac435114d87dae40bc2bfe112eee0ed5d7c6068f2e3cf9f2f6b783",
+          "elapsed_sec": 0.61,
+          "error": null,
+          "error_code": null,
+          "error_field": null,
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 7,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 1,
+            "not_required": 0,
+            "pass": 11,
+            "unknown": 0
+          },
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "all_pass": true,
+          "artifact": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q\\case_06_cmyk_tiff\\Figure6.tif",
+          "artifact_sha256": "b98939259f072b7988611af2b5e3f6b0d378897bbda8dfe07f22e87b05bcbb43",
+          "content_fingerprint": "2bab9889b6ac435114d87dae40bc2bfe112eee0ed5d7c6068f2e3cf9f2f6b783",
+          "elapsed_sec": 0.63,
+          "error": null,
+          "error_code": null,
+          "error_field": null,
+          "exit_code": 0,
+          "failed_ids": [],
+          "integrity_counts": {
+            "fail": 0,
+            "pass": 7,
+            "unknown": 0
+          },
+          "preflight_counts": {
+            "fail": 0,
+            "not_applicable": 1,
+            "not_required": 0,
+            "pass": 11,
+            "unknown": 0
+          },
+          "run": 3,
+          "status": "pass"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-14T22:45:12",
+  "python": "3.13.16",
+  "summary": {
+    "byte_identical_cases": 5,
+    "cases": 6,
+    "expected_outcomes_met": true,
+    "honest_failure_cases": 4,
+    "idempotent_cases": 6,
+    "ok": true,
+    "pass_cases": 2,
+    "repeat": 3
+  },
+  "workdir": "C:\\Users\\王亮\\AppData\\Local\\Temp\\figure-preflight-selftest-iz4emk1q"
+}
